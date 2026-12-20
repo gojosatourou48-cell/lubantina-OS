@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "package": "davinci",
+      "version": "1.0.0",
+      "description": "DaVinci package entry example for Taria custom source",
+      "aliases": [
+        "davinci",
+        "ديفينشي"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://github.com/YOUR_USER/Taria-source-code-source",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "davinci-linux.tar.gz",
+      "sha256": ""
+    },
+    {
+      "package": "librewolf",
+      "version": "latest",
+      "description": "Privacy-focused fork of Firefox — default security browser for Ubira OS",
+      "aliases": [
+        "librewolf",
+        "ليبر وولف",
+        "ليبيور",
+        "browser-private"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://gitlab.com/librewolf-community/browser/bsys6",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "librewolf-linux-x86_64.tar.gz",
+      "sha256": ""
+    },
+    {
+      "package": "firefox",
+      "version": "latest",
+      "description": "Mozilla Firefox open-source web browser for Ubira OS",
+      "aliases": [
+        "firefox",
+        "فايرفوكس",
+        "mozilla-firefox",
+        "browser"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://github.com/mozilla/gecko-dev",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "firefox-linux-x86_64.tar.xz",
+      "sha256": ""
+    },
+    {
+      "package": "wine",
+      "version": "latest",
+      "description": "Compatibility layer for running Windows (.exe) applications on Ubira/Linux",
+      "aliases": [
+        "wine",
+        "واين",
+        "windows-compat",
+        "exe"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://gitlab.winehq.org/wine/wine",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "wine-linux-x86_64.tar.xz",
+      "sha256": ""
+    },
+    {
+      "package": "bottles",
+      "version": "latest",
+      "description": "Easily manage Windows software and games using Wine prefixes",
+      "aliases": [
+        "bottles",
+        "bottle",
+        "بوتلز",
+        "بوتل"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://github.com/bottlesdevs/Bottles",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "bottles-linux-x86_64.flatpak",
+      "sha256": ""
+    },
+    {
+      "package": "widevine",
+      "version": "latest",
+      "description": "Widevine CDM DRM plugin for protected streaming playback in Firefox/LibreWolf",
+      "aliases": [
+        "widevine",
+        "وايدفاين",
+        "drm"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://github.com/nicowallis/widevine-installer",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "widevine-cdm-linux-x86_64.zip",
+      "sha256": ""
+    },
+    {
+      "package": "obs",
+      "version": "latest",
+      "description": "OBS Studio — screen recording and live streaming",
+      "aliases": [
+        "obs",
+        "obs-studio",
+        "او بي اس"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://github.com/obsproject/obs-studio",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "obs-studio-linux-x86_64.tar.gz",
+      "sha256": ""
+    },
+    {
+      "package": "vlc",
+      "version": "latest",
+      "description": "VLC Media Player — universal audio and video player",
+      "aliases": [
+        "vlc",
+        "في ال سي",
+        "media-player"
+      ],
+      "ssh_key": "SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT",
+      "download_type": "release",
+      "target_os": "linux",
+      "repo_url": "https://github.com/videolan/vlc",
+      "ssh_auth_key": "~/.ssh/id_ed25519.pub",
+      "location": "release",
+      "asset_name": "vlc-linux-x86_64.tar.xz",
+      "sha256": ""
+    }
+  ]
+}
