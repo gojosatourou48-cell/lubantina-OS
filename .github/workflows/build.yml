@@ -24,10 +24,15 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           df -h
 
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
+      - name: Checkout repository (SHA-256 compatible)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf .git repo-src
+          git clone --depth=1 "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" repo-src
+          shopt -s dotglob
+          mv repo-src/* .
+          rm -rf repo-src
 
       - name: Download base Ubuntu GNOME ISO
         run: |
