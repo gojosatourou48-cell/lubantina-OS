@@ -6,7 +6,7 @@ on:
       ubuntu_iso_url:
         description: 'Official Ubuntu Desktop (GNOME) ISO URL'
         required: true
-        default: 'https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso'
+        default: 'https://releases.ubuntu.com/26.04/ubuntu-22.04.5-desktop-amd64.iso'
       create_release:
         description: 'Upload split ISO to GitHub Releases'
         type: boolean
@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   build-iso:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Free disk space on runner
         run: |
